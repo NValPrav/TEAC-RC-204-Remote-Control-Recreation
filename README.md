@@ -17,7 +17,7 @@ The remote uses a 4-pin circular connector with the following pinout (see [Diagr
 
 ![TEAC RC-204 Connector Pinout](Diagrams/teac-rc204-connector.svg)
 
-Looking at connector on the front of the machine. 
+Looking at the connector on the front of the machine. 
 
 | Position (as drawn) | Signal       | Description                                                  |
 | ------------------- | ------------ | ------------------------------------------------------------ |
