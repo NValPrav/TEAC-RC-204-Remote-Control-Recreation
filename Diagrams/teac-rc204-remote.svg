@@ -63,4 +63,38 @@
     <text x="210" y="785" font-size="16" letter-spacing="-0.5">13</text>
     <text x="320" y="785" font-size="16" letter-spacing="-0.5">12</text>
   </g>
+
+  <g id="labels" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" text-anchor="middle">
+    <!-- Top RECORD label -->
+    <text x="115" y="72" font-size="16">RECORD</text>
+
+    <!-- Row 1 -->
+    <text x="118" y="229">REC MUTE</text>
+    <text x="302" y="229">PAUSE</text>
+
+    <!-- Row 2: << (Rewind), >> (Fast Forward) -->
+    <polygon points="117,316 107,322 117,328"/>
+    <polygon points="129,316 119,322 129,328"/>
+    <polygon points="291,316 301,322 291,328"/>
+    <polygon points="303,316 313,322 303,328"/>
+
+    <!-- Row 3: < (Play Reverse), > (Play Forward) -->
+    <polygon points="123,414 113,420 123,426"/>
+    <polygon points="297,414 307,420 297,426"/>
+
+    <!-- Row 4 -->
+    <text x="210" y="523">STOP</text>
+
+    <!-- Row 5 -->
+    <text x="100" y="619">DUPLI</text>
+    <text x="100" y="636">SYNC</text>
+    <text x="210" y="636">STZ</text>
+    <text x="320" y="636">STC</text>
+
+    <!-- Row 6 -->
+    <text x="100" y="727">COUNTER</text>
+    <text x="100" y="744">CLEAR</text>
+    <text x="210" y="744">REPEAT</text>
+    <text x="320" y="744">CUE</text>
+  </g>
 </svg>

@@ -32,7 +32,7 @@ The button on the top is **RECORD**. The remaining 13 buttons map to the LB1475M
 
 ## RC-204 Design
 
-The resistor ladder below follows **LB1475M Sample Application Circuit 2** (with `R1 = 4.7 kΩ` on the deck side) and the function mapping in [Schematics/RC-204 Schematic.cir](Schematics/RC-204%20Schematic.cir) and [Diagrams/teac-rc204-remote.svg](Diagrams/teac-rc204-remote.svg).
+The resistor ladder below follows **LB1475M Sample Application Circuit 2** (with `R1 = 4.7 kΩ` on the deck side) and the function mapping in [Schematics/RC-204 Schematic.pdf](Schematics/RC-204%20Schematic.pdf) and [Diagrams/teac-rc204-remote.svg](Diagrams/teac-rc204-remote.svg).
 
 All series resistors are standard E24 values. The LB1475M datasheet specifies ±2% tolerance or better, 1% metal film resistors are recommended. The RECORD button is wired separately. 
 
